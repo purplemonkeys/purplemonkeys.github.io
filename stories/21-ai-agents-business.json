@@ -1,0 +1,394 @@
+{
+  "id": "ai-agents-business",
+  "chip": "Les agents IA",
+  "kicker": "Technologie · Entreprises",
+  "title": "21. Les agents IA achètent pour nous",
+  "level": "A1",
+  "gist": "AI “agents” can now do chores for you, like switching your insurance, and Meta's Muse got over 10 million downloads in 40 days. That worries businesses such as banks, which do well when customers don't shop around. But agents still make mistakes, raise questions about data and trust, and very few people use them yet.",
+  "body": [
+    [
+      {
+        "fr": "Joseph Devoy {{habite|lives}} à New York.",
+        "bd": {
+          "meaning": "Joseph Devoy lives in New York.",
+          "chunks": [
+            ["Joseph Devoy habite", "Joseph Devoy lives (from habiter)"],
+            ["à New York", "in New York"]
+          ],
+          "key": "<b>“à” before a city = “in”:</b> <span class='bd-fr-i'>à New York</span> = “in New York.”"
+        }
+      },
+      {
+        "fr": "Il {{paie trop cher|pays too much}} pour l'{{assurance|insurance}} de sa voiture.",
+        "bd": {
+          "meaning": "He pays too much for his car insurance.",
+          "chunks": [
+            ["Il paie", "he pays (from payer)"],
+            ["trop cher", "too much — literally “too expensive”"],
+            ["pour l'assurance", "for the insurance"],
+            ["de sa voiture", "of his car — French says “the insurance of his car”"]
+          ],
+          "key": "<b>“de” links two nouns:</b> <span class='bd-fr-i'>l'assurance de sa voiture</span> = “his car insurance.” French puts the owner-thing second, joined by <span class='bd-fr-i'>de</span>."
+        }
+      },
+      {
+        "fr": "Il veut {{changer d'assurance|switch insurer}}, mais les sites internet sont trop {{compliqués|complicated}}.",
+        "bd": {
+          "meaning": "He wants to switch insurance, but the websites are too complicated.",
+          "chunks": [
+            ["Il veut changer", "he wants to change (vouloir + plain verb)"],
+            ["d'assurance", "insurance — changer de + noun, no “the”"],
+            ["mais", "but"],
+            ["les sites internet sont trop compliqués", "the websites are too complicated (-s to agree with “sites”)"]
+          ],
+          "key": "<b>Helper + plain verb:</b> <span class='bd-fr-i'>veut changer</span> = “wants to switch.” Only <span class='bd-fr-i'>veut</span> changes with the subject."
+        }
+      }
+    ],
+    [
+      {
+        "fr": "Alors, il {{donne|gives}} son {{contrat|contract, policy}} à Muse, un {{agent IA|AI agent}} de Meta.",
+        "bd": {
+          "meaning": "So he gives his policy to Muse, an AI agent from Meta.",
+          "chunks": [
+            ["Alors", "so / then"],
+            ["il donne son contrat", "he gives his contract"],
+            ["à Muse", "to Muse"],
+            ["un agent IA de Meta", "an AI agent from Meta — “IA” comes after “agent”"]
+          ],
+          "key": "<b>The describing word comes after the noun:</b> <span class='bd-fr-i'>un agent IA</span> = “an AI agent,” the reverse of English."
+        }
+      },
+      {
+        "fr": "En {{moins de|less than}} cinq minutes, Muse {{trouve|finds}} une {{meilleure|better}} assurance et l'{{achète|buys it}}.",
+        "bd": {
+          "meaning": "In under five minutes, Muse finds better insurance and buys it.",
+          "chunks": [
+            ["En moins de cinq minutes", "in less than five minutes"],
+            ["Muse trouve", "Muse finds"],
+            ["une meilleure assurance", "a better insurance — “meilleure” goes before the noun"],
+            ["et l'achète", "and buys it (l' = it, sitting before the verb)"]
+          ],
+          "key": "<b>“it” goes before the verb:</b> <span class='bd-fr-i'>l'achète</span> = “buys it.” French puts the little “it” word (<span class='bd-fr-i'>le/la → l'</span>) in front."
+        }
+      },
+      {
+        "fr": "Devoy {{économise|saves}} 3 500 dollars {{par an|per year}}.",
+        "bd": {
+          "meaning": "Devoy saves 3,500 dollars a year.",
+          "chunks": [
+            ["Devoy économise", "Devoy saves (from économiser)"],
+            ["3 500 dollars", "3,500 dollars — French uses a space, not a comma, in big numbers"],
+            ["par an", "per year / a year"]
+          ],
+          "key": "<b>“par” = “per”:</b> <span class='bd-fr-i'>par an</span> = “a year,” <span class='bd-fr-i'>par jour</span> = “a day.”"
+        }
+      },
+      {
+        "fr": "Muse {{annule|cancels}} aussi son {{ancien|old, former}} contrat.",
+        "bd": {
+          "meaning": "Muse also cancels his old policy.",
+          "chunks": [
+            ["Muse annule", "Muse cancels (from annuler)"],
+            ["aussi", "also"],
+            ["son ancien contrat", "his old contract — “ancien” before the noun = former"]
+          ],
+          "key": "<b>“ancien” before the noun = “former”:</b> <span class='bd-fr-i'>son ancien contrat</span> is the contract he used to have."
+        }
+      }
+    ],
+    [
+      {
+        "fr": "Un agent IA, c'est un programme {{qui travaille seul|that works on its own}}.",
+        "bd": {
+          "meaning": "An AI agent is a program that works on its own.",
+          "chunks": [
+            ["Un agent IA,", "an AI agent — named first, then explained"],
+            ["c'est un programme", "it's a program"],
+            ["qui travaille seul", "that works alone (qui = that/which)"]
+          ],
+          "key": "<b>“X, c'est …” = “X is …”:</b> name the thing, then <span class='bd-fr-i'>c'est</span> explains it. A very common way to define something."
+        }
+      },
+      {
+        "fr": "Il fait les {{tâches administratives|admin chores, paperwork}} {{à votre place|for you, in your place}}.",
+        "bd": {
+          "meaning": "It does the admin chores for you.",
+          "chunks": [
+            ["Il fait", "it does (from faire)"],
+            ["les tâches administratives", "admin tasks — adjective after the noun, with -s"],
+            ["à votre place", "in your place / instead of you"]
+          ],
+          "key": "<b>“à votre place” = “instead of you.”</b> A handy set phrase: <span class='bd-fr-i'>à ma place</span> = “instead of me.”"
+        }
+      },
+      {
+        "fr": "Aux États-Unis, Muse {{a eu|got, had}} plus de 10 millions de {{téléchargements|downloads}} en 40 jours.",
+        "bd": {
+          "meaning": "In the US, Muse got more than 10 million downloads in 40 days.",
+          "chunks": [
+            ["Aux États-Unis", "in the United States (aux = à + les, plural country)"],
+            ["Muse a eu", "Muse had / got (avoir + eu, past of avoir)"],
+            ["plus de 10 millions de téléchargements", "more than 10 million downloads"],
+            ["en 40 jours", "in 40 days"]
+          ],
+          "key": "<b>Past = avoir + past form:</b> <span class='bd-fr-i'>a eu</span> = “had / got.” Even <span class='bd-fr-i'>avoir</span> uses itself as the helper."
+        }
+      },
+      {
+        "fr": "Cette semaine, Muse {{arrive|arrives}} au {{Royaume-Uni|United Kingdom}}.",
+        "bd": {
+          "meaning": "This week, Muse is arriving in the UK.",
+          "chunks": [
+            ["Cette semaine", "this week (cette = this, feminine)"],
+            ["Muse arrive", "Muse arrives"],
+            ["au Royaume-Uni", "in/to the UK (au = à + le)"]
+          ],
+          "key": "<b>Countries take “au / aux / en”:</b> <span class='bd-fr-i'>au Royaume-Uni</span>, <span class='bd-fr-i'>aux États-Unis</span>, but <span class='bd-fr-i'>en France</span>. Cities just take <span class='bd-fr-i'>à</span>."
+        }
+      }
+    ],
+    [
+      {
+        "fr": "Ces agents sont un {{danger|threat, danger}} pour certaines {{entreprises|companies}}, comme les banques.",
+        "bd": {
+          "meaning": "These agents are a threat to some companies, like banks.",
+          "chunks": [
+            ["Ces agents sont", "these agents are"],
+            ["un danger", "a danger / threat"],
+            ["pour certaines entreprises", "for some companies (certaines = some, feminine plural)"],
+            ["comme les banques", "like banks"]
+          ],
+          "key": "<b>French keeps “the” where English drops it:</b> <span class='bd-fr-i'>comme les banques</span> = “like banks.”"
+        }
+      },
+      {
+        "fr": "Beaucoup de {{clients|customers}} {{laissent|leave}} leur argent à la banque et ne cherchent pas de meilleure {{offre|offer, deal}}.",
+        "bd": {
+          "meaning": "Many customers leave their money in the bank and don't look for a better deal.",
+          "chunks": [
+            ["Beaucoup de clients", "lots of customers"],
+            ["laissent leur argent à la banque", "leave their money at the bank"],
+            ["et ne cherchent pas", "and don't look for — the ne…pas sandwich"],
+            ["de meilleure offre", "a better offer (une → de after the negative)"]
+          ],
+          "key": "<b>Negation sandwich:</b> <span class='bd-fr-i'>ne cherchent pas</span>, and after it <span class='bd-fr-i'>une meilleure offre</span> becomes <span class='bd-fr-i'>de meilleure offre</span>."
+        }
+      },
+      {
+        "fr": "Avec un agent, {{on peut|you can}} {{facilement|easily}} trouver une meilleure banque.",
+        "bd": {
+          "meaning": "With an agent, you can easily find a better bank.",
+          "chunks": [
+            ["Avec un agent", "with an agent"],
+            ["on peut", "you can / people can (on = people in general)"],
+            ["facilement", "easily (-ment = -ly)"],
+            ["trouver une meilleure banque", "find a better bank (plain verb after peut)"]
+          ],
+          "key": "<b>“-ment” = “-ly”:</b> <span class='bd-fr-i'>facile → facilement</span>, “easy → easily.”"
+        }
+      },
+      {
+        "fr": "Alors les banques {{vont peut-être devoir|may have to}} payer plus d'{{intérêts|interest}}.",
+        "bd": {
+          "meaning": "So the banks may have to pay more interest.",
+          "chunks": [
+            ["Alors les banques", "so the banks"],
+            ["vont peut-être", "are perhaps going to (aller = near future)"],
+            ["devoir payer", "have to pay (devoir + plain verb)"],
+            ["plus d'intérêts", "more interest (plus de = more; de → d')"]
+          ],
+          "key": "<b>Helpers can stack:</b> <span class='bd-fr-i'>vont devoir payer</span> = “are going to have to pay.” Only the first helper (<span class='bd-fr-i'>vont</span>) changes; the rest stay plain."
+        }
+      }
+    ],
+    [
+      {
+        "fr": "Mais il y a aussi des problèmes.",
+        "bd": {
+          "meaning": "But there are problems too.",
+          "chunks": [
+            ["Mais", "but"],
+            ["il y a", "there is / there are — a fixed phrase"],
+            ["aussi des problèmes", "also some problems"]
+          ],
+          "key": "<b>il y a = “there is / there are.”</b> The same phrase works for one thing or many."
+        }
+      },
+      {
+        "fr": "Alex Masmej {{demande à|asks}} son agent de {{choisir|choose}} la {{nourriture|food}} et les {{boissons|drinks}} pour une {{fête d'entreprise|company party}}.",
+        "bd": {
+          "meaning": "Alex Masmej asks his agent to choose the food and drinks for a company party.",
+          "chunks": [
+            ["Alex Masmej demande à son agent", "Alex Masmej asks his agent (demander à = ask someone)"],
+            ["de choisir", "to choose — demander à quelqu'un DE + plain verb"],
+            ["la nourriture et les boissons", "the food and the drinks"],
+            ["pour une fête d'entreprise", "for a company party"]
+          ],
+          "key": "<b>demander à quelqu'un de + plain verb = “ask someone to do.”</b> <span class='bd-fr-i'>demande à son agent de choisir</span>."
+        }
+      },
+      {
+        "fr": "L'agent {{commande|orders}} 50 espresso martinis : c'est {{beaucoup trop|far too many}} !",
+        "bd": {
+          "meaning": "The agent orders 50 espresso martinis: that's far too many!",
+          "chunks": [
+            ["L'agent commande", "the agent orders (from commander)"],
+            ["50 espresso martinis", "50 espresso martinis (the cocktail name stays in English)"],
+            ["c'est beaucoup trop", "that's way too much / too many"]
+          ],
+          "key": "<b>“beaucoup trop” = “way too much / many”:</b> <span class='bd-fr-i'>trop</span> = too much, and <span class='bd-fr-i'>beaucoup</span> in front makes it stronger."
+        }
+      },
+      {
+        "fr": "Masmej {{annule|cancels}} la {{commande|order}}, mais l'agent {{continue|keeps going}}.",
+        "bd": {
+          "meaning": "Masmej cancels the order, but the agent keeps going.",
+          "chunks": [
+            ["Masmej annule la commande", "Masmej cancels the order"],
+            ["mais", "but"],
+            ["l'agent continue", "the agent carries on"]
+          ],
+          "key": "<b>One word, two jobs:</b> <span class='bd-fr-i'>commander</span> = “to order,” and <span class='bd-fr-i'>une commande</span> = “an order.”"
+        }
+      }
+    ],
+    [
+      {
+        "fr": "Un agent est plus {{utile|useful}} quand il {{connaît|knows}} beaucoup de choses {{sur vous|about you}}.",
+        "bd": {
+          "meaning": "An agent is more useful when it knows a lot about you.",
+          "chunks": [
+            ["Un agent est plus utile", "an agent is more useful (plus + adjective = more ___)"],
+            ["quand il connaît", "when it knows (from connaître)"],
+            ["beaucoup de choses", "lots of things"],
+            ["sur vous", "about you"]
+          ],
+          "key": "<b>plus + adjective = “more ___”:</b> <span class='bd-fr-i'>plus utile</span> = “more useful.” The mirror of <span class='bd-fr-i'>moins cher</span>."
+        }
+      },
+      {
+        "fr": "Michael Stokes est un {{ancien|former}} agent de la CIA.",
+        "bd": {
+          "meaning": "Michael Stokes is a former CIA agent.",
+          "chunks": [
+            ["Michael Stokes est", "Michael Stokes is"],
+            ["un ancien agent", "a former agent — the human kind, this time"],
+            ["de la CIA", "of the CIA"]
+          ],
+          "key": "<b>“ancien” before the noun = “former” again:</b> <span class='bd-fr-i'>un ancien agent</span> = an ex-agent, not an old one."
+        }
+      },
+      {
+        "fr": "{{Aujourd'hui|today}}, il travaille dans la {{sécurité des données|data security}}.",
+        "bd": {
+          "meaning": "Today he works in data security.",
+          "chunks": [
+            ["Aujourd'hui", "today / nowadays"],
+            ["il travaille", "he works"],
+            ["dans la sécurité des données", "in data security (des = de + les)"]
+          ],
+          "key": "<b>des = de + les:</b> <span class='bd-fr-i'>la sécurité des données</span> = “the security of the data,” i.e. “data security.”"
+        }
+      },
+      {
+        "fr": "{{Pour lui|in his view}}, un agent qui sait {{pourquoi|why}} vous achetez peut aussi {{influencer|influence}} vos {{achats|purchases}}.",
+        "bd": {
+          "meaning": "In his view, an agent that knows why you buy can also influence what you buy.",
+          "chunks": [
+            ["Pour lui", "for him / in his opinion"],
+            ["un agent qui sait pourquoi vous achetez", "an agent that knows why you buy"],
+            ["peut aussi influencer", "can also influence (pouvoir + plain verb)"],
+            ["vos achats", "your purchases (from acheter)"]
+          ],
+          "key": "<b>“Pour lui” = “in his view.”</b> A short way to report someone's opinion: <span class='bd-fr-i'>pour moi</span> = “in my view.”"
+        }
+      }
+    ],
+    [
+      {
+        "fr": "{{Pour le moment|for now}}, {{peu de gens|few people}} utilisent ces agents.",
+        "bd": {
+          "meaning": "For now, few people use these agents.",
+          "chunks": [
+            ["Pour le moment", "for now — a fixed phrase"],
+            ["peu de gens", "few people (peu de = not many)"],
+            ["utilisent ces agents", "use these agents"]
+          ],
+          "key": "<b>“peu de” = “few / not much”:</b> the opposite of <span class='bd-fr-i'>beaucoup de</span>. Both are followed by plain <span class='bd-fr-i'>de</span>."
+        }
+      },
+      {
+        "fr": "{{Pendant|during}} la semaine d'Halloween, Uber et Uber Eats ont eu {{environ|about}} 320 millions de {{trajets|rides, trips}} et de {{commandes|orders}}.",
+        "bd": {
+          "meaning": "During Halloween week, Uber and Uber Eats had about 320 million rides and orders.",
+          "chunks": [
+            ["Pendant la semaine d'Halloween", "during Halloween week"],
+            ["Uber et Uber Eats ont eu", "Uber and Uber Eats had (avoir + eu, plural)"],
+            ["environ 320 millions", "about 320 million"],
+            ["de trajets et de commandes", "of rides and orders — “de” repeated before each noun"]
+          ],
+          "key": "<b>“environ” = “about / roughly”:</b> put it before any number, <span class='bd-fr-i'>environ 320 millions</span>."
+        }
+      },
+      {
+        "fr": "Environ 500 commandes de repas et {{seulement|only}} quatre trajets {{sont passés par|went through}} des agents IA.",
+        "bd": {
+          "meaning": "About 500 food orders and only four rides went through AI agents.",
+          "chunks": [
+            ["Environ 500 commandes de repas", "about 500 meal orders"],
+            ["et seulement quatre trajets", "and only four rides"],
+            ["sont passés", "went (être + passé — past of passer)"],
+            ["par des agents IA", "through AI agents"]
+          ],
+          "key": "<b>Past with être:</b> movement verbs like <span class='bd-fr-i'>passer</span> (here) use <span class='bd-fr-i'>être</span>, and the past form agrees: <span class='bd-fr-i'>passés</span> takes -s for the plural."
+        }
+      }
+    ],
+    [
+      {
+        "fr": "Pour Vishal Shah, de Meta, la {{confiance|trust}} est {{essentielle|essential}}.",
+        "bd": {
+          "meaning": "For Vishal Shah, from Meta, trust is essential.",
+          "chunks": [
+            ["Pour Vishal Shah, de Meta", "for Vishal Shah, from Meta"],
+            ["la confiance", "trust"],
+            ["est essentielle", "is essential (-le to agree with feminine “confiance”)"]
+          ],
+          "key": "<b>The adjective agrees with its noun:</b> <span class='bd-fr-i'>la confiance</span> is feminine, so <span class='bd-fr-i'>essentiel</span> becomes <span class='bd-fr-i'>essentielle</span>."
+        }
+      },
+      {
+        "fr": "Les gens {{doivent|have to}} {{faire confiance à|trust}} leur agent.",
+        "bd": {
+          "meaning": "People have to trust their agent.",
+          "chunks": [
+            ["Les gens doivent", "people must / have to (from devoir)"],
+            ["faire confiance à", "trust — literally “make trust to”"],
+            ["leur agent", "their agent"]
+          ],
+          "key": "<b>“faire confiance à” = “to trust”:</b> French builds it with <span class='bd-fr-i'>faire</span> + a noun. Learn it as one block."
+        }
+      }
+    ]
+  ],
+  "grammar": [
+    {
+      "fr": "Muse a eu / sont passés",
+      "en": "<b>Two ways to make the past.</b> Most verbs use <span class='fr'>avoir</span> (<span class='fr'>a eu</span>, <span class='fr'>ont eu</span>). A small group of movement verbs use <span class='fr'>être</span> (<span class='fr'>sont passés</span>), and then the past form agrees like an adjective. Your “past = avoir/être + verb” key."
+    },
+    {
+      "fr": "vont peut-être devoir payer",
+      "en": "<b>Helpers stack.</b> <span class='fr'>aller</span> (future) + <span class='fr'>devoir</span> (must) + <span class='fr'>payer</span>: only the first one changes with the subject, the others stay plain. Your helper-plus-plain-verb key, twice in a row."
+    },
+    {
+      "fr": "son ancien contrat / un ancien agent",
+      "en": "<b>Some adjectives go before the noun.</b> <span class='fr'>meilleur</span> and <span class='fr'>ancien</span> sit in front. And <span class='fr'>ancien</span> before the noun means “former,” not “old.”"
+    }
+  ],
+  "quiz": {
+    "q": "Combien d'argent Joseph Devoy économise par an avec Muse ?",
+    "a": "Il économise 3 500 dollars par an. (He saves 3,500 dollars a year.)"
+  },
+  "flag": "This is a long FT feature, heavily compressed: I kept Devoy's insurance story, Muse's launch, the threat to banks, the espresso-martini mistake, the data worry, the Uber numbers and the trust point, and dropped the sections on shops, property, travel, energy and tickets. Devoy's and Masmej's stories happened in the past but are told in the present to keep it simple. Stokes's and Shah's lines are paraphrased, not quoted. Language notes: <span class='fr'>la semaine d'Halloween</span> is common, but some writers say <span class='fr'>de Halloween</span>, and both are seen. <span class='fr'>un danger pour</span> is simpler than the more exact <span class='fr'>une menace pour</span> (“a threat to”). <span class='fr'>payer plus d'intérêts</span> is clear, but a bank writer would more likely say <span class='fr'>des taux d'intérêt plus élevés</span> (“higher interest rates”)."
+}
