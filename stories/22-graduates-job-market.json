@@ -1,0 +1,402 @@
+{
+  "id": "graduates-job-market",
+  "chip": "Jeunes diplômés",
+  "kicker": "Économie · Travail",
+  "title": "22. C'est plus difficile pour les jeunes diplômés",
+  "level": "A1",
+  "gist": "For decades a university degree was the safe path to a good job, but in the US, Europe and elsewhere young graduates are losing that edge: more of them are unemployed and the extra pay a degree brings is shrinking. The Economist argues the main reason is not worse universities but that employers can now give many “graduate” jobs to people without degrees, and that the trend began before AI.",
+  "body": [
+    [
+      {
+        "fr": "{{Pendant des années|for years}}, le plan {{était|was}} simple : aller à l'université, trouver un bon travail et {{gagner de l'argent|earn money}}.",
+        "bd": {
+          "meaning": "For years, the plan was simple: go to university, find a good job and earn money.",
+          "chunks": [
+            ["Pendant des années", "for years (pendant = during / for)"],
+            ["le plan était simple", "the plan was simple — était = 'was', the past of est"],
+            ["aller à l'université", "go to university"],
+            ["trouver un bon travail", "find a good job — 'bon' sits BEFORE the noun"],
+            ["et gagner de l'argent", "and earn money"]
+          ],
+          "key": "<b>A list of plain verbs = a list of steps.</b> <span class='bd-fr-i'>aller, trouver, gagner</span> stay plain, like “go, find, earn” in a recipe."
+        }
+      },
+      {
+        "fr": "Aujourd'hui, c'est plus difficile pour les jeunes {{diplômés|graduates}}.",
+        "bd": {
+          "meaning": "Today, it's harder for young graduates.",
+          "chunks": [
+            ["Aujourd'hui", "today"],
+            ["c'est plus difficile", "it's harder (plus = more)"],
+            ["pour les jeunes diplômés", "for young graduates (diplômé = someone with a diploma/degree)"]
+          ],
+          "key": "<b>plus + adjective = “more ___.”</b> <span class='bd-fr-i'>plus difficile</span> = “more difficult,” the everyday way to say “harder.”"
+        }
+      }
+    ],
+    [
+      {
+        "fr": "Les grandes {{entreprises|companies}} de la tech {{suppriment|cut, get rid of}} des {{emplois|jobs}}.",
+        "bd": {
+          "meaning": "The big tech companies are cutting jobs.",
+          "chunks": [
+            ["Les grandes entreprises", "the big companies — 'grandes' comes BEFORE the noun"],
+            ["de la tech", "of tech / in tech"],
+            ["suppriment", "cut / get rid of (from supprimer; -ent = plural subject)"],
+            ["des emplois", "jobs (emploi = job, a bit more formal than travail)"]
+          ],
+          "key": "<b>“grandes” goes before the noun</b> and agrees with it: <span class='bd-fr-i'>entreprises</span> is feminine plural, so <span class='bd-fr-i'>grand</span> becomes <span class='bd-fr-i'>grandes</span>."
+        }
+      },
+      {
+        "fr": "Et l'IA va {{peut-être|maybe}} {{bientôt|soon}} prendre le travail des {{avocats|lawyers}}.",
+        "bd": {
+          "meaning": "And AI may soon take lawyers' jobs.",
+          "chunks": [
+            ["Et l'IA", "and AI"],
+            ["va … prendre", "is going to take — aller + plain verb"],
+            ["peut-être bientôt", "maybe soon (sitting between the two verbs)"],
+            ["le travail des avocats", "the work of lawyers (des = de + les)"]
+          ],
+          "key": "<b>aller + plain verb = future.</b> <span class='bd-fr-i'>va prendre</span> = “is going to take”; little words like <span class='bd-fr-i'>bientôt</span> slip in between."
+        }
+      }
+    ],
+    [
+      {
+        "fr": "Aux États-Unis, un {{économiste|economist}} {{a étudié|studied}} les jeunes de 22 à 27 ans avec un {{diplôme universitaire|university degree}}.",
+        "bd": {
+          "meaning": "In the United States, an economist studied young people aged 22 to 27 with a university degree.",
+          "chunks": [
+            ["Aux États-Unis", "in the United States (aux = à + les, for a plural country)"],
+            ["un économiste a étudié", "an economist studied — a + past form"],
+            ["les jeunes de 22 à 27 ans", "young people aged 22 to 27 (de … à = from … to)"],
+            ["avec un diplôme universitaire", "with a university degree — adjective after the noun"]
+          ],
+          "key": "<b>Past = avoir + past form:</b> <span class='bd-fr-i'>a étudié</span> = “studied.” The <span class='bd-fr-i'>a</span> is the same little word as “has.”"
+        }
+      },
+      {
+        "fr": "Pour la première fois, ils sont plus souvent au {{chômage|unemployment}} que la {{moyenne|average}} des Américains.",
+        "bd": {
+          "meaning": "For the first time, they are unemployed more often than the average American.",
+          "chunks": [
+            ["Pour la première fois", "for the first time — a fixed phrase"],
+            ["ils sont plus souvent", "they are more often"],
+            ["au chômage", "unemployed (être au chômage = to be out of work)"],
+            ["que la moyenne des Américains", "than the average of Americans"]
+          ],
+          "key": "<b>plus … que = “more … than.”</b> <span class='bd-fr-i'>plus souvent … que la moyenne</span> = “more often than the average.”"
+        }
+      },
+      {
+        "fr": "Le problème {{touche|affects, hits}} {{surtout|mostly, especially}} les jeunes qui {{cherchent|are looking for}} leur premier travail.",
+        "bd": {
+          "meaning": "The problem mostly hits young people looking for their first job.",
+          "chunks": [
+            ["Le problème touche", "the problem affects (toucher = touch / affect)"],
+            ["surtout", "mostly / especially"],
+            ["les jeunes", "young people"],
+            ["qui cherchent leur premier travail", "who are looking for their first job"]
+          ],
+          "key": "<b>“qui” hooks a description onto a noun:</b> <span class='bd-fr-i'>les jeunes qui cherchent…</span> = “young people WHO are looking…”"
+        }
+      }
+    ],
+    [
+      {
+        "fr": "Dans l'Union européenne, au Royaume-Uni, au Canada et au Japon, la situation {{semble|seems}} {{similaire|similar}}.",
+        "bd": {
+          "meaning": "In the European Union, the UK, Canada and Japan, the situation seems similar.",
+          "chunks": [
+            ["Dans l'Union européenne", "in the European Union"],
+            ["au Royaume-Uni, au Canada et au Japon", "in the UK, in Canada and in Japan (au = à + le)"],
+            ["la situation", "the situation"],
+            ["semble similaire", "seems similar (from sembler)"]
+          ],
+          "key": "<b>“au” + a masculine country = “in”:</b> <span class='bd-fr-i'>au Canada, au Japon</span>. Feminine countries take <span class='bd-fr-i'>en</span> (<span class='bd-fr-i'>en France</span>)."
+        }
+      },
+      {
+        "fr": "{{Même|even}} les diplômés des {{meilleures écoles|best schools}} ont des problèmes.",
+        "bd": {
+          "meaning": "Even graduates of the best schools have problems.",
+          "chunks": [
+            ["Même", "even"],
+            ["les diplômés", "the graduates"],
+            ["des meilleures écoles", "of the best schools (des = de + les)"],
+            ["ont des problèmes", "have problems"]
+          ],
+          "key": "<b>“meilleures” goes BEFORE the noun</b> and agrees: <span class='bd-fr-i'>écoles</span> is feminine plural, so <span class='bd-fr-i'>meilleur</span> becomes <span class='bd-fr-i'>meilleures</span>."
+        }
+      },
+      {
+        "fr": "En 2024, 80 % des diplômés de l'{{école de commerce|business school}} de Stanford {{ont trouvé|found}} un travail en trois mois.",
+        "bd": {
+          "meaning": "In 2024, 80% of Stanford business-school graduates found a job within three months.",
+          "chunks": [
+            ["En 2024", "in 2024 (en + year)"],
+            ["80 % des diplômés", "80% of the graduates — French puts a space before %"],
+            ["de l'école de commerce de Stanford", "of Stanford's business school (école de commerce = business school)"],
+            ["ont trouvé un travail", "found a job — ont + past form"],
+            ["en trois mois", "within three months"]
+          ],
+          "key": "<b>Past = avoir + past form, plural:</b> <span class='bd-fr-i'>ils ont trouvé</span> = “they found.” Only the helper changes (<span class='bd-fr-i'>a</span> → <span class='bd-fr-i'>ont</span>)."
+        }
+      },
+      {
+        "fr": "En 2021, {{c'était|it was}} 91 %.",
+        "bd": {
+          "meaning": "In 2021, it was 91%.",
+          "chunks": [
+            ["En 2021", "in 2021"],
+            ["c'était", "it was — the past of c'est"],
+            ["91 %", "91 percent"]
+          ],
+          "key": "<b>c'est → c'était:</b> “it is” becomes “it was.” <span class='bd-fr-i'>c'était</span> is one of the most common past forms in French — worth learning as a block."
+        }
+      }
+    ],
+    [
+      {
+        "fr": "Les diplômés gagnent plus d'argent que les autres, mais l'{{écart|gap}} {{diminue|is shrinking}}.",
+        "bd": {
+          "meaning": "Graduates earn more money than others, but the gap is shrinking.",
+          "chunks": [
+            ["Les diplômés gagnent", "graduates earn"],
+            ["plus d'argent que les autres", "more money than the others (plus de + noun)"],
+            ["mais l'écart", "but the gap"],
+            ["diminue", "is shrinking / getting smaller (from diminuer)"]
+          ],
+          "key": "<b>plus de + noun = “more ___”:</b> <span class='bd-fr-i'>plus d'argent</span> = “more money.” With a noun you need the little <span class='bd-fr-i'>de</span>."
+        }
+      },
+      {
+        "fr": "Aux États-Unis, en 2015, l'écart {{était de|was}} 69 %.",
+        "bd": {
+          "meaning": "In the US, in 2015, the gap was 69%.",
+          "chunks": [
+            ["Aux États-Unis", "in the US"],
+            ["en 2015", "in 2015"],
+            ["l'écart était de 69 %", "the gap was 69% — French adds 'de' before the number"]
+          ],
+          "key": "<b>être de + number:</b> for a size or amount, French says <span class='bd-fr-i'>l'écart est de 69 %</span> (“the gap is OF 69%”)."
+        }
+      },
+      {
+        "fr": "En 2024, il était de 50 %.",
+        "bd": {
+          "meaning": "In 2024, it was 50%.",
+          "chunks": [
+            ["En 2024", "in 2024"],
+            ["il était", "it was ('il' stands in for l'écart, which is masculine)"],
+            ["de 50 %", "50% (the same 'de' before the number)"]
+          ],
+          "key": "<b>“il” can mean “it”:</b> French has no separate “it,” so <span class='bd-fr-i'>il</span> replaces a masculine thing (<span class='bd-fr-i'>l'écart</span>)."
+        }
+      }
+    ],
+    [
+      {
+        "fr": "{{Est-ce que|(turns a sentence into a question)}} c'est {{grave|serious, bad}} ?",
+        "bd": {
+          "meaning": "Is it a serious problem?",
+          "chunks": [
+            ["Est-ce que", "question marker — no meaning of its own"],
+            ["c'est grave", "it's serious / it's bad"]
+          ],
+          "key": "<b>Est-ce que + normal sentence = a question.</b> <span class='bd-fr-i'>C'est grave.</span> → <span class='bd-fr-i'>Est-ce que c'est grave ?</span> No word order changes."
+        }
+      },
+      {
+        "fr": "Le {{scientifique|scientist}} Peter Turchin pense que c'est un {{risque|risk}}.",
+        "bd": {
+          "meaning": "The scientist Peter Turchin thinks it's a risk.",
+          "chunks": [
+            ["Le scientifique Peter Turchin", "the scientist Peter Turchin"],
+            ["pense que", "thinks that (from penser)"],
+            ["c'est un risque", "it's a risk"]
+          ],
+          "key": "<b>penser que = “to think that.”</b> French never drops the <span class='bd-fr-i'>que</span>, even where English can drop “that.”"
+        }
+      },
+      {
+        "fr": "Dans l'histoire, quand il y a {{trop de|too many}} diplômés {{déçus|disappointed}}, il y a souvent des {{révoltes|revolts, unrest}}.",
+        "bd": {
+          "meaning": "In history, when there are too many disappointed graduates, there is often unrest.",
+          "chunks": [
+            ["Dans l'histoire", "in history"],
+            ["quand il y a", "when there are (il y a = there is / are)"],
+            ["trop de diplômés déçus", "too many disappointed graduates — 'déçus' after the noun"],
+            ["il y a souvent des révoltes", "there are often revolts"]
+          ],
+          "key": "<b>trop de + noun = “too many / too much”:</b> <span class='bd-fr-i'>trop de diplômés</span>. Like <span class='bd-fr-i'>beaucoup de</span>, it takes a plain <span class='bd-fr-i'>de</span>."
+        }
+      }
+    ],
+    [
+      {
+        "fr": "Pourquoi est-ce que les diplômés {{perdent|are losing}} leurs {{avantages|advantages}} ?",
+        "bd": {
+          "meaning": "Why are graduates losing their advantages?",
+          "chunks": [
+            ["Pourquoi est-ce que", "why (+ question marker)"],
+            ["les diplômés perdent", "graduates are losing (from perdre)"],
+            ["leurs avantages", "their advantages (leurs = their, plural)"]
+          ],
+          "key": "<b>Question word + est-ce que:</b> <span class='bd-fr-i'>Pourquoi est-ce que…</span> = “why…?” The rest is a normal sentence."
+        }
+      },
+      {
+        "fr": "{{Peut-être que|maybe}} les universités sont moins bonnes {{qu'avant|than before}}.",
+        "bd": {
+          "meaning": "Maybe universities are worse than before.",
+          "chunks": [
+            ["Peut-être que", "maybe (que links it to a full sentence)"],
+            ["les universités sont", "universities are"],
+            ["moins bonnes", "less good — 'bonnes' agrees with universités (feminine plural)"],
+            ["qu'avant", "than before (que → qu')"]
+          ],
+          "key": "<b>moins … que = “less … than.”</b> <span class='bd-fr-i'>moins bonnes qu'avant</span> = “less good than before,” i.e. worse."
+        }
+      },
+      {
+        "fr": "Mais une {{étude|study}} {{récente|recent}} donne une autre {{explication|explanation}}.",
+        "bd": {
+          "meaning": "But a recent study gives another explanation.",
+          "chunks": [
+            ["Mais une étude récente", "but a recent study — 'récente' after the noun"],
+            ["donne", "gives (from donner)"],
+            ["une autre explication", "another explanation (autre = other)"]
+          ],
+          "key": "<b>Adjective after the noun, and agreeing:</b> <span class='bd-fr-i'>étude</span> is feminine, so <span class='bd-fr-i'>récent</span> becomes <span class='bd-fr-i'>récente</span>."
+        }
+      },
+      {
+        "fr": "Aujourd'hui, des gens sans diplôme peuvent faire le travail des diplômés.",
+        "bd": {
+          "meaning": "Today, people without a degree can do graduates' jobs.",
+          "chunks": [
+            ["Aujourd'hui", "today"],
+            ["des gens sans diplôme", "people without a degree — no 'un' after sans"],
+            ["peuvent faire", "can do (pouvoir + plain verb)"],
+            ["le travail des diplômés", "the work of graduates"]
+          ],
+          "key": "<b>Helper + plain verb:</b> <span class='bd-fr-i'>peuvent faire</span> = “can do.” Only <span class='bd-fr-i'>peuvent</span> changes; <span class='bd-fr-i'>faire</span> stays plain."
+        }
+      },
+      {
+        "fr": "Par exemple, {{tout le monde|everyone}} a un smartphone et {{sait utiliser|knows how to use}} la technologie.",
+        "bd": {
+          "meaning": "For example, everyone has a smartphone and knows how to use technology.",
+          "chunks": [
+            ["Par exemple", "for example"],
+            ["tout le monde a", "everyone has — singular verb"],
+            ["un smartphone", "a smartphone (common in French too)"],
+            ["et sait utiliser la technologie", "and knows how to use technology (savoir + plain verb)"]
+          ],
+          "key": "<b>“tout le monde” = everyone, and it's singular:</b> <span class='bd-fr-i'>tout le monde a</span>, not <span class='bd-fr-i'>ont</span> — just like English “everyone has.”"
+        }
+      }
+    ],
+    [
+      {
+        "fr": "C'est facile d'{{accuser|blame}} l'IA.",
+        "bd": {
+          "meaning": "It's easy to blame AI.",
+          "chunks": [
+            ["C'est facile", "it's easy"],
+            ["d'accuser", "to blame (de → d' before a vowel)"],
+            ["l'IA", "AI"]
+          ],
+          "key": "<b>c'est + adjective + de + plain verb:</b> <span class='bd-fr-i'>c'est facile d'accuser</span> = “it's easy to blame.”"
+        }
+      },
+      {
+        "fr": "Mais ces problèmes {{ont commencé|started}} avant ChatGPT.",
+        "bd": {
+          "meaning": "But these problems started before ChatGPT.",
+          "chunks": [
+            ["Mais ces problèmes", "but these problems (ces = these/those)"],
+            ["ont commencé", "started — ont + past form"],
+            ["avant ChatGPT", "before ChatGPT"]
+          ],
+          "key": "<b>Past = avoir + past form:</b> <span class='bd-fr-i'>ont commencé</span> = “started.” The -é ending marks the past form."
+        }
+      },
+      {
+        "fr": "Dans la finance et le {{droit|law}}, il y a aussi moins d'emplois pour les jeunes.",
+        "bd": {
+          "meaning": "In finance and law, there are also fewer jobs for young people.",
+          "chunks": [
+            ["Dans la finance et le droit", "in finance and law (French keeps 'the')"],
+            ["il y a aussi", "there are also"],
+            ["moins d'emplois", "fewer jobs (moins de + noun)"],
+            ["pour les jeunes", "for young people"]
+          ],
+          "key": "<b>moins de + noun = “fewer / less ___”:</b> <span class='bd-fr-i'>moins d'emplois</span> = “fewer jobs.” One phrase covers both “fewer” and “less.”"
+        }
+      }
+    ],
+    [
+      {
+        "fr": "Aux États-Unis, entre 2013 et 2022, le nombre d'étudiants {{a baissé|went down}} de 5 %.",
+        "bd": {
+          "meaning": "In the US, between 2013 and 2022, the number of students fell by 5%.",
+          "chunks": [
+            ["Aux États-Unis", "in the US"],
+            ["entre 2013 et 2022", "between 2013 and 2022"],
+            ["le nombre d'étudiants", "the number of students"],
+            ["a baissé de 5 %", "went down by 5% (de = by, with a change)"]
+          ],
+          "key": "<b>de + number = “by” for a change:</b> <span class='bd-fr-i'>a baissé de 5 %</span> = “fell by 5%.”"
+        }
+      },
+      {
+        "fr": "Mais en France, le nombre d'étudiants {{a augmenté|went up}} de 36 % en dix ans.",
+        "bd": {
+          "meaning": "But in France, the number of students rose by 36% in ten years.",
+          "chunks": [
+            ["Mais en France", "but in France (en + feminine country)"],
+            ["le nombre d'étudiants", "the number of students"],
+            ["a augmenté de 36 %", "went up by 36%"],
+            ["en dix ans", "in ten years"]
+          ],
+          "key": "<b>“en” + a feminine country = “in”:</b> <span class='bd-fr-i'>en France</span>, but <span class='bd-fr-i'>au Canada</span> and <span class='bd-fr-i'>aux États-Unis</span>."
+        }
+      },
+      {
+        "fr": "Pour les jeunes diplômés, l'{{avenir|future}} est moins simple qu'avant.",
+        "bd": {
+          "meaning": "For young graduates, the future is less simple than before.",
+          "chunks": [
+            ["Pour les jeunes diplômés", "for young graduates"],
+            ["l'avenir", "the future"],
+            ["est moins simple", "is less simple"],
+            ["qu'avant", "than before"]
+          ],
+          "key": "<b>moins + adjective + que = “less … than”:</b> the story ends where it began — the simple plan is <span class='bd-fr-i'>moins simple qu'avant</span>."
+        }
+      }
+    ]
+  ],
+  "grammar": [
+    {
+      "fr": "Le plan était simple · C'était 91 %",
+      "en": "<b>était / c'était = “was / it was.”</b> This is the <b>imparfait</b>, a second past form used for how things were (descriptions, numbers, situations). You don't need to drill it yet: just read <span class='fr'>était</span> as “was” and <span class='fr'>c'était</span> as “it was.”"
+    },
+    {
+      "fr": "Ils ont trouvé un travail",
+      "en": "<b>avoir + past participle = the past (passé composé).</b> The helper changes with the subject (<span class='fr'>a étudié, ont trouvé, ont commencé, a baissé</span>); the main verb takes its past form. Your “past = avoir/être + verb” key."
+    },
+    {
+      "fr": "plus difficile · moins bonnes qu'avant · plus d'argent",
+      "en": "<b>Comparing with plus / moins.</b> <span class='fr'>plus</span> = more, <span class='fr'>moins</span> = less, <span class='fr'>que</span> = than. Before a noun add <span class='fr'>de</span>: <span class='fr'>plus d'argent, moins d'emplois</span>."
+    }
+  ],
+  "quiz": {
+    "q": "En 2024, combien de diplômés de l'école de commerce de Stanford ont trouvé un travail en trois mois ?",
+    "a": "80 %. En 2021, c'était 91 %. (80%. In 2021, it was 91%.)"
+  },
+  "flag": "Compressed a long opinion piece: I left out the Luigi Mangione example, the Dickens reading study, the Oxford/Cambridge aside, the jobs-site data, most country figures, and The Economist's own jabs (e.g. that governments subsidise “useless degrees”). The 69% → 50% gap is The Economist's estimate for young Americans versus high-school graduates; I simplified that to “the others.” The Turchin lines merge his “too many elites” idea with the article's history point, so treat them as a summary, not a quote. I softened the article's flat “AI will soon take your job” to <span class='fr'>va peut-être</span> (“may”). French notes: <span class='fr'>C'est facile d'accuser l'IA</span> is correct but casual; a writer might say <span class='fr'>Il est tentant d'accuser l'IA</span>. <span class='fr'>était</span> / <span class='fr'>c'était</span> is the imparfait, a past form beyond your three core tenses, explained in the grammar notes."
+}
