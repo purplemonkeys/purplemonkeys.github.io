@@ -1,0 +1,370 @@
+{
+  "id": "maserati-huawei",
+  "chip": "Maserati et Huawei",
+  "kicker": "Voitures · Chine",
+  "title": "23. Maserati veut revenir avec Huawei",
+  "level": "A1",
+  "gist": "Maserati, the 112-year-old Italian luxury car brand owned by Stellantis, has shrunk to just 7,900 cars a year. To save it cheaply, Stellantis is teaming it up with Chinese partners (JAC Motors and two Huawei-linked companies) for electric cars and software, under a new boss from Ferrari. Analysts warn this is risky because of US rules on Chinese software and Huawei's recent US conviction.",
+  "body": [
+    [
+      {
+        "fr": "Maserati est une {{marque|brand}} italienne de {{voitures de luxe|luxury cars}}.",
+        "bd": {
+          "meaning": "Maserati is an Italian luxury car brand.",
+          "chunks": [
+            ["Maserati est", "Maserati is"],
+            ["une marque italienne", "an Italian brand — 'italienne' after the noun"],
+            ["de voitures de luxe", "of luxury cars (de links the nouns: 'cars of luxury')"]
+          ],
+          "key": "<b>Adjective after the noun, and agreeing with it:</b> <span class='bd-fr-i'>marque</span> is feminine, so <span class='bd-fr-i'>italien</span> becomes <span class='bd-fr-i'>italienne</span>."
+        }
+      },
+      {
+        "fr": "Elle a 112 ans.",
+        "bd": {
+          "meaning": "It is 112 years old.",
+          "chunks": [
+            ["Elle", "it ('elle' stands in for the brand, which is feminine)"],
+            ["a 112 ans", "is 112 years old — literally 'has 112 years'"]
+          ],
+          "key": "<b>Age uses avoir, not être:</b> French says <span class='bd-fr-i'>elle a 112 ans</span>, “it has 112 years.”"
+        }
+      },
+      {
+        "fr": "Mais aujourd'hui, elle {{vend|sells}} très {{peu de|few}} voitures.",
+        "bd": {
+          "meaning": "But today it sells very few cars.",
+          "chunks": [
+            ["Mais aujourd'hui", "but today"],
+            ["elle vend", "it sells (from vendre)"],
+            ["très peu de voitures", "very few cars (peu de = few / not much)"]
+          ],
+          "key": "<b>peu de + noun = “few / not much.”</b> Like <span class='bd-fr-i'>beaucoup de</span>, it takes plain <span class='bd-fr-i'>de</span>, never <span class='bd-fr-i'>des</span>."
+        }
+      },
+      {
+        "fr": "En 2017, elle {{a vendu|sold (past tense)}} {{plus de|more than}} 50 000 voitures.",
+        "bd": {
+          "meaning": "In 2017, it sold more than 50,000 cars.",
+          "chunks": [
+            ["En 2017", "in 2017 (en before a year)"],
+            ["elle a vendu", "it sold (a = has + vendu = past form)"],
+            ["plus de 50 000 voitures", "more than 50,000 cars — French uses a space, not a comma, in big numbers"]
+          ],
+          "key": "<b>Past = avoir + past form:</b> <span class='bd-fr-i'>a vendu</span> = “sold.” <span class='bd-fr-i'>vendre</span> → <span class='bd-fr-i'>vendu</span>."
+        }
+      },
+      {
+        "fr": "{{L'année dernière|last year}}, elle a vendu {{seulement|only}} 7 900 voitures.",
+        "bd": {
+          "meaning": "Last year, it sold only 7,900 cars.",
+          "chunks": [
+            ["L'année dernière", "last year — 'dernière' after the noun"],
+            ["elle a vendu", "it sold"],
+            ["seulement 7 900 voitures", "only 7,900 cars"]
+          ],
+          "key": "<b>“dernière” after the noun = “last (just gone)”:</b> <span class='bd-fr-i'>l'année dernière</span> = “last year.”"
+        }
+      }
+    ],
+    [
+      {
+        "fr": "Maserati {{appartient à|belongs to}} Stellantis, un grand {{groupe|group, company}} européen.",
+        "bd": {
+          "meaning": "Maserati belongs to Stellantis, a big European group.",
+          "chunks": [
+            ["Maserati appartient à", "Maserati belongs to (from appartenir à)"],
+            ["Stellantis", "the company that also owns Peugeot, Fiat and Jeep"],
+            ["un grand groupe européen", "a big European group — 'grand' before, 'européen' after"]
+          ],
+          "key": "<b>Short common adjectives go first:</b> <span class='bd-fr-i'>grand</span> sits before the noun, but <span class='bd-fr-i'>européen</span> follows the usual “after” rule."
+        }
+      },
+      {
+        "fr": "Stellantis a 14 marques, {{comme|like}} Peugeot, Fiat et Jeep.",
+        "bd": {
+          "meaning": "Stellantis has 14 brands, such as Peugeot, Fiat and Jeep.",
+          "chunks": [
+            ["Stellantis a", "Stellantis has"],
+            ["14 marques", "14 brands"],
+            ["comme Peugeot, Fiat et Jeep", "like Peugeot, Fiat and Jeep"]
+          ],
+          "key": "<b>comme = “like / such as”</b> before a list of examples."
+        }
+      },
+      {
+        "fr": "Maserati est {{une des plus petites|one of the smallest}}.",
+        "bd": {
+          "meaning": "Maserati is one of the smallest.",
+          "chunks": [
+            ["Maserati est", "Maserati is"],
+            ["une des", "one of the (des = de + les)"],
+            ["plus petites", "smallest — plus + adjective; 'petites' agrees with 'marques'"]
+          ],
+          "key": "<b>les plus + adjective = “the most / the -est”:</b> <span class='bd-fr-i'>les plus petites</span> = “the smallest.”"
+        }
+      }
+    ],
+    [
+      {
+        "fr": "Maintenant, Maserati {{veut travailler|wants to work}} avec des {{entreprises|companies}} chinoises.",
+        "bd": {
+          "meaning": "Now Maserati wants to work with Chinese companies.",
+          "chunks": [
+            ["Maintenant", "now"],
+            ["Maserati veut", "Maserati wants (from vouloir)"],
+            ["travailler", "to work — stays plain"],
+            ["avec des entreprises chinoises", "with Chinese companies"]
+          ],
+          "key": "<b>Helper + plain verb:</b> only <span class='bd-fr-i'>veut</span> changes; <span class='bd-fr-i'>travailler</span> stays plain."
+        }
+      },
+      {
+        "fr": "Il y a JAC, un {{constructeur|carmaker}} chinois, et deux entreprises {{liées à|linked to}} Huawei.",
+        "bd": {
+          "meaning": "There's JAC, a Chinese carmaker, and two companies linked to Huawei.",
+          "chunks": [
+            ["Il y a", "there is / there are"],
+            ["JAC, un constructeur chinois", "JAC, a Chinese carmaker (constructeur = builder, maker)"],
+            ["et deux entreprises", "and two companies"],
+            ["liées à Huawei", "linked to Huawei ('liées' agrees with 'entreprises')"]
+          ],
+          "key": "<b>il y a = “there is / are.”</b> Here it introduces a list of partners."
+        }
+      },
+      {
+        "fr": "{{Ensemble|together}}, ils vont {{développer|develop}} des {{voitures électriques|electric cars}}.",
+        "bd": {
+          "meaning": "Together they are going to develop electric cars.",
+          "chunks": [
+            ["Ensemble", "together"],
+            ["ils vont développer", "they're going to develop"],
+            ["des voitures électriques", "electric cars — adjective after the noun"]
+          ],
+          "key": "<b>aller + plain verb = future:</b> <span class='bd-fr-i'>vont développer</span> = “are going to develop.”"
+        }
+      },
+      {
+        "fr": "Ils vont aussi {{travailler sur|work on}} les {{logiciels|software}} et la {{conduite autonome|self-driving}}.",
+        "bd": {
+          "meaning": "They will also work on software and self-driving.",
+          "chunks": [
+            ["Ils vont aussi travailler", "they're also going to work"],
+            ["sur les logiciels", "on software (logiciel = a piece of software)"],
+            ["et la conduite autonome", "and self-driving (conduite = driving)"]
+          ],
+          "key": "<b>French keeps “the” where English drops it:</b> <span class='bd-fr-i'>les logiciels</span>, <span class='bd-fr-i'>la conduite</span> = just “software,” “driving.”"
+        }
+      },
+      {
+        "fr": "Maserati {{apporte|brings}} son {{savoir-faire|know-how}} : le design, les {{matériaux|materials}} et la qualité.",
+        "bd": {
+          "meaning": "Maserati brings its know-how: design, materials and quality.",
+          "chunks": [
+            ["Maserati apporte", "Maserati brings (from apporter)"],
+            ["son savoir-faire", "its know-how — literally 'knowing-how-to-do'"],
+            ["le design, les matériaux et la qualité", "design, materials and quality"]
+          ],
+          "key": "<b>savoir-faire = “know-how.”</b> A compound of two plain verbs, <span class='bd-fr-i'>savoir</span> (know) + <span class='bd-fr-i'>faire</span> (do); English borrowed it too."
+        }
+      }
+    ],
+    [
+      {
+        "fr": "Pour Stellantis, c'est {{moins cher|cheaper}}.",
+        "bd": {
+          "meaning": "For Stellantis, it's cheaper.",
+          "chunks": [
+            ["Pour Stellantis", "for Stellantis"],
+            ["c'est", "it is"],
+            ["moins cher", "less expensive / cheaper"]
+          ],
+          "key": "<b>moins + adjective = “less ___”:</b> <span class='bd-fr-i'>moins cher</span> is the everyday “cheaper.”"
+        }
+      },
+      {
+        "fr": "Selon le groupe, il va {{investir|invest}} {{deux fois moins|half as much}}.",
+        "bd": {
+          "meaning": "According to the group, it will invest half as much.",
+          "chunks": [
+            ["Selon le groupe", "according to the group"],
+            ["il va investir", "it's going to invest"],
+            ["deux fois moins", "half as much — literally 'two times less'"]
+          ],
+          "key": "<b>deux fois moins = “half as much.”</b> French counts down: “two times less.” (<span class='bd-fr-i'>deux fois plus</span> = “twice as much.”)"
+        }
+      },
+      {
+        "fr": "{{Grâce à ça|thanks to this}}, une {{toute nouvelle|brand-new}} Maserati va {{sortir|come out}} en 2028.",
+        "bd": {
+          "meaning": "Thanks to this, a brand-new Maserati will come out in 2028.",
+          "chunks": [
+            ["Grâce à ça", "thanks to this"],
+            ["une toute nouvelle Maserati", "a brand-new Maserati (toute = completely)"],
+            ["va sortir", "is going to come out (sortir = go out / be launched)"],
+            ["en 2028", "in 2028"]
+          ],
+          "key": "<b>aller + plain verb = future:</b> <span class='bd-fr-i'>va sortir</span> = “is going to come out.”"
+        }
+      }
+    ],
+    [
+      {
+        "fr": "Maserati va aussi avoir un nouveau {{patron|boss}}.",
+        "bd": {
+          "meaning": "Maserati is also getting a new boss.",
+          "chunks": [
+            ["Maserati va aussi avoir", "Maserati is also going to have"],
+            ["un nouveau patron", "a new boss — 'nouveau' before the noun"]
+          ],
+          "key": "<b>“nouveau” goes BEFORE the noun,</b> like <span class='bd-fr-i'>grand</span>, <span class='bd-fr-i'>petit</span> and <span class='bd-fr-i'>vrai</span>."
+        }
+      },
+      {
+        "fr": "Il {{s'appelle|is called}} Enrico Galliera.",
+        "bd": {
+          "meaning": "His name is Enrico Galliera.",
+          "chunks": [
+            ["Il s'appelle", "he is called — literally 'he calls himself'"],
+            ["Enrico Galliera", "the new boss"]
+          ],
+          "key": "<b>s'appeler = “to be called”:</b> <span class='bd-fr-i'>il s'appelle</span> is how French gives a name."
+        }
+      },
+      {
+        "fr": "Il {{vient de|comes from}} Ferrari, une autre marque italienne.",
+        "bd": {
+          "meaning": "He comes from Ferrari, another Italian brand.",
+          "chunks": [
+            ["Il vient de", "he comes from (from venir)"],
+            ["Ferrari", "Ferrari"],
+            ["une autre marque italienne", "another Italian brand"]
+          ],
+          "key": "<b>venir de + a place/company = “come from.”</b> Careful: <span class='bd-fr-i'>venir de</span> + a plain verb means “have just done” — not the case here."
+        }
+      },
+      {
+        "fr": "Il veut {{aider|help}} Maserati à {{retrouver|get back, regain}} sa place.",
+        "bd": {
+          "meaning": "He wants to help Maserati get back its place.",
+          "chunks": [
+            ["Il veut aider", "he wants to help"],
+            ["Maserati", "Maserati"],
+            ["à retrouver", "to get back / regain"],
+            ["sa place", "its place / position"]
+          ],
+          "key": "<b>aider quelqu'un à + plain verb = “help someone do”:</b> <span class='bd-fr-i'>aider Maserati à retrouver</span>."
+        }
+      }
+    ],
+    [
+      {
+        "fr": "Mais des {{analystes|analysts}} voient un {{risque|risk}}.",
+        "bd": {
+          "meaning": "But analysts see a risk.",
+          "chunks": [
+            ["Mais des analystes", "but (some) analysts"],
+            ["voient", "see (from voir, plural)"],
+            ["un risque", "a risk"]
+          ],
+          "key": "<b>“des” = “some,” often dropped in English:</b> <span class='bd-fr-i'>des analystes</span> = just “analysts.”"
+        }
+      },
+      {
+        "fr": "Aux États-Unis, les {{règles|rules}} sur les logiciels chinois sont très {{strictes|strict}}.",
+        "bd": {
+          "meaning": "In the US, the rules on Chinese software are very strict.",
+          "chunks": [
+            ["Aux États-Unis", "in the United States (aux = à + les; the country is plural)"],
+            ["les règles", "the rules"],
+            ["sur les logiciels chinois", "on Chinese software"],
+            ["sont très strictes", "are very strict ('strictes' agrees with 'règles')"]
+          ],
+          "key": "<b>aux = à + les:</b> plural countries take <span class='bd-fr-i'>aux</span>, so “in the US” is <span class='bd-fr-i'>aux États-Unis</span>."
+        }
+      },
+      {
+        "fr": "Et les États-Unis sont le {{marché|market}} le plus important pour les voitures de luxe.",
+        "bd": {
+          "meaning": "And the US is the most important market for luxury cars.",
+          "chunks": [
+            ["Et les États-Unis sont", "and the US is — plural verb, because 'les États-Unis' is plural"],
+            ["le marché", "the market"],
+            ["le plus important", "the most important — 'le' appears twice"],
+            ["pour les voitures de luxe", "for luxury cars"]
+          ],
+          "key": "<b>Superlative after the noun repeats “le”:</b> <span class='bd-fr-i'>le marché le plus important</span> = “the most important market.”"
+        }
+      },
+      {
+        "fr": "L'Europe veut aussi {{moins dépendre de|depend less on}} la technologie chinoise.",
+        "bd": {
+          "meaning": "Europe also wants to depend less on Chinese technology.",
+          "chunks": [
+            ["L'Europe veut aussi", "Europe also wants"],
+            ["moins dépendre de", "to depend less on — 'moins' sits before the plain verb"],
+            ["la technologie chinoise", "Chinese technology"]
+          ],
+          "key": "<b>Helper + plain verb again:</b> <span class='bd-fr-i'>veut … dépendre</span>; <span class='bd-fr-i'>moins</span> slips in just before the plain verb."
+        }
+      },
+      {
+        "fr": "Le mois dernier, un {{jury|jury}} de New York {{a déclaré|declared, found}} Huawei {{coupable|guilty}} de {{fraude bancaire|bank fraud}}, {{entre autres|among other things}}.",
+        "bd": {
+          "meaning": "Last month, a New York jury found Huawei guilty of bank fraud, among other things.",
+          "chunks": [
+            ["Le mois dernier", "last month — same pattern as 'l'année dernière'"],
+            ["un jury de New York", "a New York jury"],
+            ["a déclaré Huawei coupable", "found Huawei guilty (a déclaré = past)"],
+            ["de fraude bancaire", "of bank fraud"],
+            ["entre autres", "among other things"]
+          ],
+          "key": "<b>Past = avoir + past form:</b> <span class='bd-fr-i'>a déclaré</span> = “declared / found.”"
+        }
+      },
+      {
+        "fr": "Huawei va {{faire appel|appeal}}.",
+        "bd": {
+          "meaning": "Huawei is going to appeal.",
+          "chunks": [
+            ["Huawei va", "Huawei is going to"],
+            ["faire appel", "appeal — a fixed legal phrase (faire = do/make)"]
+          ],
+          "key": "<b>faire + noun makes many set phrases:</b> <span class='bd-fr-i'>faire appel</span> = “to appeal.”"
+        }
+      },
+      {
+        "fr": "Un {{analyste|analyst}} dit : « Si ça {{se passe mal|goes badly}}, ça peut être la {{fin|end}} pour Maserati. »",
+        "bd": {
+          "meaning": "An analyst says: “If it goes badly, it could be the end for Maserati.”",
+          "chunks": [
+            ["Un analyste dit", "an analyst says"],
+            ["Si ça se passe mal", "if it goes badly (se passer = to go / happen)"],
+            ["ça peut être", "it can be / it could be"],
+            ["la fin pour Maserati", "the end for Maserati"]
+          ],
+          "key": "<b>si + present tense = “if”:</b> after <span class='bd-fr-i'>si</span>, French uses the plain present, just like English (“if it goes badly”)."
+        }
+      }
+    ]
+  ],
+  "grammar": [
+    {
+      "fr": "Ils vont développer",
+      "en": "<b>aller + plain verb = the near future.</b> Only <span class='fr'>aller</span> changes (<span class='fr'>vont</span>, <span class='fr'>va</span>); the second verb stays plain. Also in <span class='fr'>va sortir</span>, <span class='fr'>va faire appel</span>."
+    },
+    {
+      "fr": "Elle a vendu",
+      "en": "<b>avoir + past form = the past (passé composé).</b> <span class='fr'>a vendu</span> = “sold,” <span class='fr'>a déclaré</span> = “declared.” Your “past = avoir/être + verb” key."
+    },
+    {
+      "fr": "une des plus petites",
+      "en": "<b>plus + adjective = the superlative.</b> <span class='fr'>les plus petites</span> = “the smallest,” <span class='fr'>le marché le plus important</span> = “the most important market.” After the noun, <span class='fr'>le</span> appears twice."
+    }
+  ],
+  "quiz": {
+    "q": "Pourquoi Stellantis travaille avec des entreprises chinoises ?",
+    "a": "Parce que c'est moins cher : le groupe va investir deux fois moins. (Because it's cheaper: the group will invest half as much.)"
+  },
+  "flag": "Compressed a lot: I dropped Santo Ficili (the outgoing boss, who also runs Alfa Romeo), the new Levante SUV, the Tridente concept car, the Maextro brand in China, Stellantis's other Chinese deals (Leapmotor, Dongfeng) and the Aito example. <b>“vendu”</b>: the FT counts “shipments” (7,900 vs 50,000+), which I called sales for simplicity. <b>JAC</b> is state-owned, and the two Huawei companies are a Huawei-led alliance (HIMA) and a Huawei subsidiary (Yinwang); I just say “liées à Huawei.” <b>deux fois moins</b>: the group says investments halve and production costs fall. <b>le marché le plus important</b> softens the FT's “most lucrative.” The Huawei verdict also covered conspiracy to steal trade secrets, hence <span class='fr'>entre autres</span>. Galliera's line is paraphrased, not quoted. French check: <span class='fr'>Pourquoi Stellantis travaille…</span> is the spoken question form; formal French would say <span class='fr'>Pourquoi Stellantis travaille-t-il…</span>."
+}
